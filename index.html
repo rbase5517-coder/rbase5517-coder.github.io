@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rbase2026 - Apps</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+      background: #f0f4f8;
+      color: #1a2a3a;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a6fba, #0d4f8a);
+      color: white;
+      text-align: center;
+      padding: 60px 20px 80px;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      opacity: 0.85;
+    }
+
+    .wave {
+      display: block;
+      width: 100%;
+      height: 50px;
+      background: #f0f4f8;
+      clip-path: ellipse(55% 100% at 50% 100%);
+      margin-top: -1px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.3rem;
+      color: #1a6fba;
+      font-weight: 600;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 24px;
+    }
+
+    .app-card {
+      background: white;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 4px 20px rgba(26, 111, 186, 0.08);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .app-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(26, 111, 186, 0.15);
+    }
+
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .app-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      flex-shrink: 0;
+    }
+
+    .app-icon.checkr  { background: linear-gradient(135deg, #1a6fba, #0d4f8a); }
+    .app-icon.routie  { background: linear-gradient(135deg, #2196f3, #0b7dda); }
+    .app-icon.spotnote{ background: linear-gradient(135deg, #42a5f5, #1565c0); }
+    .app-icon.soundr  { background: linear-gradient(135deg, #1e88e5, #0d47a1); }
+
+    .app-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1a2a3a;
+    }
+
+    .app-tagline {
+      font-size: 0.82rem;
+      color: #1a6fba;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .app-description {
+      font-size: 0.93rem;
+      color: #4a5a6a;
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+
+    .app-features {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+
+    .app-features li {
+      font-size: 0.88rem;
+      color: #5a6a7a;
+      padding: 4px 0;
+    }
+
+    .app-store-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #1a2a3a;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .app-store-btn:hover {
+      background: #1a6fba;
+    }
+
+    .app-store-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: #8a9aaa;
+      font-size: 0.85rem;
+      border-top: 1px solid #dde4ec;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      .apps-grid { grid-template-columns: 1fr; }
+      .app-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>rbase2026</h1>
+  <p>日常をもっとスマートにするアプリを作っています</p>
+</header>
+<div class="wave"></div>
+
+<main>
+  <p class="section-title">Apps</p>
+
+  <div class="apps-grid">
+
+    <!-- CheckR -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon checkr">📋</div>
+        <div>
+          <div class="app-name">CheckR</div>
+          <div class="app-tagline">現場検査チェックリスト管理</div>
+        </div>
+      </div>
+      <p class="app-description">
+        建設現場の検査をスマートに。検査項目の進捗管理から図面への書き込み、LINEでの報告共有まで一つのアプリで完結します。
+      </p>
+      <ul class="app-features">
+        <li>✅ 検査項目の進捗を一目で確認</li>
+        <li>📅 予定日・完了日の管理と通知</li>
+        <li>🖊 図面に直接書き込み</li>
+        <li>📤 進捗報告をLINEで即共有</li>
+      </ul>
+      <a class="app-store-btn" href="https://apps.apple.com/app/checkr/id6772466250" target="_blank">
+        <svg viewBox="0 0 814 1000"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.8 135.4-317.7 268.3-317.7 99.8 0 162.6 53.3 217.6 53.3 52.5 0 125.6-56.5 235.5-56.5zm-86.3-200.3c50.7-60.2 87.1-143.9 87.1-227.6 0-11.3-.6-22.9-2.5-32.1-83.2 3.1-181.3 55.5-241 121.4-45.8 50.7-88.3 134.5-88.3 219.6 0 12.5 2.2 24.4 3.2 28.1 5.1.6 13.3 1.9 21.4 1.9 74.9 0 165.6-49.9 220.1-111.3z"/></svg>
+        App Storeで入手
+      </a>
+    </div>
+
+    <!-- Routie -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon routie">🗺</div>
+        <div>
+          <div class="app-name">Routie</div>
+          <div class="app-tagline">複数地点の効率ルート最適化</div>
+        </div>
+      </div>
+      <p class="app-description">
+        複数の目的地をどの順番で回るか迷ったことはありませんか？Routieは効率のいい順番を自動で計算します。現場巡回・営業まわり・旅行計画に。
+      </p>
+      <ul class="app-features">
+        <li>📍 複数地点を登録してルートを最適化</li>
+        <li>🔄 順番の入れ替えも自由自在</li>
+        <li>🗾 地図で視覚的に確認</li>
+        <li>🚗 移動時間・距離を節約</li>
+      </ul>
+      <a class="app-store-btn" href="https://apps.apple.com/app/routie/id6771384207" target="_blank">
+        <svg viewBox="0 0 814 1000"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.8 135.4-317.7 268.3-317.7 99.8 0 162.6 53.3 217.6 53.3 52.5 0 125.6-56.5 235.5-56.5zm-86.3-200.3c50.7-60.2 87.1-143.9 87.1-227.6 0-11.3-.6-22.9-2.5-32.1-83.2 3.1-181.3 55.5-241 121.4-45.8 50.7-88.3 134.5-88.3 219.6 0 12.5 2.2 24.4 3.2 28.1 5.1.6 13.3 1.9 21.4 1.9 74.9 0 165.6-49.9 220.1-111.3z"/></svg>
+        App Storeで入手
+      </a>
+    </div>
+
+    <!-- SpotNote -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon spotnote">📍</div>
+        <div>
+          <div class="app-name">SpotNote</div>
+          <div class="app-tagline">場所連動リマインダー</div>
+        </div>
+      </div>
+      <p class="app-description">
+        行きたい場所・忘れちゃいけない用事を、到着した瞬間に通知でお知らせ。「あれ買うの忘れた！」がなくなります。
+      </p>
+      <ul class="app-features">
+        <li>🔔 場所に着いた瞬間に自動通知</li>
+        <li>📝 場所を登録するだけでOK</li>
+        <li>🏃 着いたら・離れたら通知を選択</li>
+        <li>🛒 「買い忘れ」「用事忘れ」をゼロに</li>
+      </ul>
+      <a class="app-store-btn" href="https://apps.apple.com/app/spotnote/id6774167759" target="_blank">
+        <svg viewBox="0 0 814 1000"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.8 135.4-317.7 268.3-317.7 99.8 0 162.6 53.3 217.6 53.3 52.5 0 125.6-56.5 235.5-56.5zm-86.3-200.3c50.7-60.2 87.1-143.9 87.1-227.6 0-11.3-.6-22.9-2.5-32.1-83.2 3.1-181.3 55.5-241 121.4-45.8 50.7-88.3 134.5-88.3 219.6 0 12.5 2.2 24.4 3.2 28.1 5.1.6 13.3 1.9 21.4 1.9 74.9 0 165.6-49.9 220.1-111.3z"/></svg>
+        App Storeで入手
+      </a>
+    </div>
+
+    <!-- SoundR -->
+    <div class="app-card">
+      <div class="app-header">
+        <div class="app-icon soundr">🎵</div>
+        <div>
+          <div class="app-name">SoundR</div>
+          <div class="app-tagline">クリエイター専用ミュージックアプリ</div>
+        </div>
+      </div>
+      <p class="app-description">
+        自分で作った音楽を管理・再生できる、クリエイター専用のミュージックアプリ。アルバムを作成して曲を整理し、歌詞を見ながら再生できます。
+      </p>
+      <ul class="app-features">
+        <li>🎵 アルバム作成・管理</li>
+        <li>📝 歌詞表示しながら再生</li>
+        <li>🎛 ロック画面・ミニプレイヤー対応</li>
+        <li>📦 アルバムをZIPでまるごと共有</li>
+      </ul>
+      <a class="app-store-btn" href="https://apps.apple.com/app/soundr/id6775120989" target="_blank">
+        <svg viewBox="0 0 814 1000"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-57.8-155.5-127.4C46 790.7 0 663 0 541.8c0-207.8 135.4-317.7 268.3-317.7 99.8 0 162.6 53.3 217.6 53.3 52.5 0 125.6-56.5 235.5-56.5zm-86.3-200.3c50.7-60.2 87.1-143.9 87.1-227.6 0-11.3-.6-22.9-2.5-32.1-83.2 3.1-181.3 55.5-241 121.4-45.8 50.7-88.3 134.5-88.3 219.6 0 12.5 2.2 24.4 3.2 28.1 5.1.6 13.3 1.9 21.4 1.9 74.9 0 165.6-49.9 220.1-111.3z"/></svg>
+        App Storeで入手
+      </a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 rbase2026. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
